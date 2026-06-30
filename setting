@@ -1,0 +1,11 @@
+{
+  "inputs": [],
+  "servers": {
+    "amplitude/mcp-server-guide": {
+      "type": "http",
+      "url": "https://mcp.amplitude.com/mcp",
+      "headers": null,
+      "disabled": false
+    }
+  }
+}
